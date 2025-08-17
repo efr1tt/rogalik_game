@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <title>Пошаговая игра «РОГАЛИК»</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="game.js" defer></script>
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>Игровое поле</h1>
+      <div id="hud" class="row">
+        <div class="row">
+          <strong>HP:</strong>
+          <div id="hpbar" title="Здоровье"><div></div></div>
+          <span id="hptext">100 / 100</span>
+        </div>
+        <span class="pill" id="sword">Меч: нет</span>
+        <span class="pill" id="kills">Убийств: 0</span>
+      </div>
+      <div id="legend" class="row">
+        Управление: <span class="kbd">W</span><span class="kbd">A</span
+        ><span class="kbd">S</span><span class="kbd">D</span> — ходить,
+        <span class="kbd">Space</span> — ударить (по соседу). Цель — выжить.
+      </div>
+      <canvas id="game" width="1280" height="768"></canvas>
+      <div id="log"></div>
+    </div>
+
+    <div id="overlay">
+      <div class="panel">
+        <h2 id="ov-title" style="margin: 0 0 10px">Итог</h2>
+        <p id="ov-msg" style="margin: 0 0 16px; opacity: 0.9"></p>
+        <button id="restart">Сыграть ещё раз</button>
+      </div>
+    </div>
+  </body>
+</html>
